@@ -1,0 +1,62 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    @font-face {
+      font-family: Quicksand;
+      src: url(quicksand/Quicksand_Bold_Oblique.otf);
+    }
+    body {
+      background-color: #0b1a4a;
+      color: white;
+    }
+    #mapa {
+      width: 150%;
+      height: 500px;
+      background: url('Captura de tela 2026-02-05 110214.png') center/cover no-repeat;
+    }
+    h2 {
+      margin-top: 30px;
+      background-color: #447eb1;
+      padding: 10px 25px;
+      margin-left: 10%;
+      margin-right: 12%;
+      border-radius: 30px;
+      font-size: 20px;
+      font-weight: bold;
+      color: white;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+    #capacete {
+      margin-top: -22%;
+      width: 16%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin-left: 41%;
+      margin-bottom: 2%;
+    }
+    #moeda {
+      margin-top: 2%;
+      width: 9%;
+      margin-left: 6%;
+      margin-bottom: 9%;
+    }
+    #pessoa {
+      margin-top: -14%;
+      display: flex;
+      align-items: center;
+      width: 9%;
+      margin-left: 87%;
+      margin-bottom: 9%;
+    }
+    nav{
+      background-color: white;
+      border-radius: 5PX;
+      margin-top: 60%;
+    }

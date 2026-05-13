@@ -1,0 +1,65 @@
+
+     body, html {
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background:linear-gradient(to bottom, #1a4a9d, #02023b);
+      background-repeat: no-repeat;
+    
+     font-family: cursive;
+}
+.btsuario{
+ 
+}
+@font-face {
+  font-family: Quicksand;
+  src: url(quicksand/Quicksand_Bold_Oblique.otf);
+}
+.explic{
+    color: #000000a6;
+    font-family: cursive;
+    margin-bottom: 2%; 
+    margin-left: 7%;
+    color: #fdf9e9;
+    font-size: 19px;
+}  
+
+#motorista{
+    color:#92918b;
+    background-color: #fdf9e9;
+     width: 100%;
+      padding: 16px 22px;
+      margin-bottom: 1rem;
+      border: 0;
+      border-radius: 18px;
+      font-size: 1rem;
+      transition: border-color 0.3s;
+    text-decoration: none;
+     font-family: cursive;
+
+
+}
+#usuario{
+    color:#92918b;
+    background-color: #fdf9e9;
+     width: 100px;
+      padding: 16px 22px;
+      margin-bottom: 1rem;
+      border: 0;
+      border-radius: 18px;
+      font-size: 1rem;
+      transition: border-color 0.3s;
+       text-decoration: none;
+       font-family: cursive;
+}
+#moto{
+ color: #000000a6;
+    font-family: cursive;
+    margin-bottom: 2%; 
+    margin-left: 7%;
+    color: #fdf9e9;
+    font-size: 16px;
+     
+    
+}

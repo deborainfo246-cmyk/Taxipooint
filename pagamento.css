@@ -1,0 +1,72 @@
+body,
+html {
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #1a4a9d, #02023b);
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+@font-face {
+  font-family: Quicksand;
+  src: url(quicksand/Quicksand_Bold_Oblique.otf);
+}
+#dinheiro{
+    border: 0;
+  width: 100%;
+  padding: 12px 1px;
+  margin-bottom: 1rem;
+  box-shadow: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  background-color: #cee4f6;
+  text-align: center;
+  margin-top: 5%;
+}
+#pix{
+    border: 0;
+  width: 100%;
+  padding: 12px 1px;
+  margin-bottom: 1rem;
+  box-shadow: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  background-color: #cee4f6;
+  text-align: center;
+    margin-top: 5%;
+}
+#cartao{
+    border: 0;
+  width: 100%;
+  padding: 12px 1px;
+  margin-bottom: 1rem;
+  box-shadow: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  background-color: #cee4f6;
+  text-align: center;
+    margin-top: 5%;
+}
+::placeholder{
+  color: black;
+}
+#lgpix{
+  width: 10%;
+  transition: border-color 0.3s;
+  color: #82834b2d;
+  font-size: 14px;  
+  margin-top: 5%;
+  margin-left: 77%;
+  position: absolute;
+}
+#lgcartao{
+    width: 13%;
+  transition: border-color 0.3s;
+  color: #82834b2d;
+  font-size: 14px;  
+  margin-top: 4%;
+  margin-left: 77%;
+  position: absolute;
+}
